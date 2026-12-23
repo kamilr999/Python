@@ -14,10 +14,7 @@ orientacji. Można również pokazać lub ukryć informacje o kwaternionie.
 
 ZASADA DZIAŁANIA
 ----------------
-Wierzchołki sześcianu są opisane współrzędnymi (x, y, z). Do określania
-orientacji obiektu wykorzystywane są kwaterniony, które pozwalają
-reprezentować obroty w przestrzeni trójwymiarowej i łączyć kolejne
-obroty za pomocą mnożenia.
+Wierzchołki sześcianu są opisane współrzędnymi (x, y, z). Do określania orientacji obiektu wykorzystywane są kwaterniony, które pozwalają reprezentować obroty w przestrzeni trójwymiarowej i łączyć kolejne obroty za pomocą mnożenia.
 
 Kwaternion ma postać:
 
@@ -37,13 +34,17 @@ Wynik zawiera nowe współrzędne obróconego wektora. Dla kwaternionu
 jednostkowego odwrotność jest równa sprzężeniu. Dlatego przed
 wykonaniem obrotu kwaternion jest normalizowany.
 
-W programie kwaternion określa aktualną orientację sześcianu. Kolejne
-obroty wokół wybranych osi są zapisywane przez mnożenie kwaternionów,
-dzięki czemu można wykonywać kilka obrotów bezpośrednio jeden po drugim.
+W programie kwaternion określa aktualną orientację sześcianu. Po
+naciśnięciu klawisza tworzony jest kwaternion opisujący obrót o 3 stopnie
+wokół wybranej osi. Następnie jest on mnożony przez kwaternion
+dotychczasowej orientacji. W ten sposób kolejne obroty są łączone,
+a orientacja obiektu jest aktualizowana. Po aktualizacji kwaternion
+jest normalizowany.
 
+W trybie automatycznym program wykonuje kolejne obroty wokół osi Y.
 Po obliczeniu nowych współrzędnych wierzchołków program przekształca
-je na położenia na ekranie. Następnie rysuje krawędzie sześcianu
-oraz osie współrzędnych.
+je na położenia na ekranie za pomocą projekcji perspektywicznej.
+Następnie rysuje krawędzie sześcianu oraz osie współrzędnych.
 
 UKŁAD OSI
 ---------
@@ -56,13 +57,16 @@ orientację zgodnie z obrotem obiektu:
 
 STEROWANIE
 ----------
-Strzałka w lewo  - obrót wokół osi Y w lewo
-Strzałka w prawo - obrót wokół osi Y w prawo
-Strzałka w górę   - obrót wokół osi X
-Strzałka w dół    - obrót wokół osi X w przeciwnym kierunku
-Q                 - obrót wokół osi Z w jednym kierunku
-E                 - obrót wokół osi Z w przeciwnym kierunku
+STEROWANIE
+----------
+Strzałka w lewo  - obrót wokół osi Y o -3 stopnie
+Strzałka w prawo - obrót wokół osi Y o +3 stopnie
+Strzałka w górę  - obrót wokół osi X o -3 stopnie
+Strzałka w dół   - obrót wokół osi X o +3 stopnie
+Q                 - obrót wokół osi Z o -3 stopnie
+E                 - obrót wokół osi Z o +3 stopnie
 Spacja            - włączenie lub zatrzymanie automatycznego obrotu
+                    wokół osi Y
 R                 - przywrócenie początkowej orientacji sześcianu
 I                 - pokazanie lub ukrycie informacji o kwaternionie
 Esc               - zamknięcie programu
