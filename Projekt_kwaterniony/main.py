@@ -1,4 +1,4 @@
-"""Quaternion 3D Studio: sterowanie obrotem sześcianu za pomocą kwaternionów.
+"""Sterowanie obrotem sześcianu za pomocą kwaternionów.
 
 Sterowanie:
     Strzałki - obrót wokół osi X i Y
