@@ -57,8 +57,6 @@ orientację zgodnie z obrotem obiektu:
 
 STEROWANIE
 ----------
-STEROWANIE
-----------
 Strzałka w lewo  - obrót wokół osi Y o -3 stopnie
 Strzałka w prawo - obrót wokół osi Y o +3 stopnie
 Strzałka w górę  - obrót wokół osi X o -3 stopnie
