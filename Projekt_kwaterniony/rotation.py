@@ -26,7 +26,6 @@ def quaternion_from_axis_angle(axis, angle_degrees):
 
 
 def rotate_vector(vector, rotation):
-    """Obraca wektor wzorem q * v * q⁻¹."""
     rotation = rotation.normalize()
     vector_quaternion = Quaternion(0, vector.x, vector.y, vector.z)
     result = rotation * vector_quaternion * rotation.conjugate()
